@@ -49,7 +49,7 @@ Developed an automated scenario using Make.com such that it:
 
 Step 4 (Data Analysis)-
 
-Calculated 6 Key Performance Indicators (KPIs).
+Calculated 6 Key Performance Indicators (KPIs): Total Bookings, Cancellation Rate, Average Daily Rate, Average Lead time, Repeat Customer Rate, Estimated Total Revenue.
 Created 5 pivot tables in the Analysis worksheet.
 Organized the processed information to facilitate reporting.
 
