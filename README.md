@@ -64,8 +64,47 @@ Step 6 (Scheduling)-
 Scheduled the Make.com scenario to run on a weekly schedule and activated the scenario.
 
 
+KEY BUSINESS INSIGHTS:
 
-LEAERNING OUTCOMES:
+Based on the analysis of 119,390 hotel booking records, the following business insights were identified:
+
+1. City Hotels account for 66.45% of total bookings and thus demonstrate significantly higher booking volumes.
+
+Despite fewer bookings, Resort Hotels contribute approximately 44.63% of total estimated revenue.
+
+The differences in pricing and guest spending patterns between the two hotel categories should be investigated.
+
+2. August records the highest booking volume, with 13,877 bookings. While January records the lowest, with 5,929 bookings.
+
+In months of August and July, the owner should ensure sufficient hotel staffing, room availability and promotional activities.
+
+3. Online Travel Agencies (Online TA) contribute 47.30% of total bookings. While Direct bookings contribute only 10.56%.
+
+The substantial contribution from online booking platforms highlights the importance of distribution channel management and opportunities to strengthen direct booking channels.
+
+4. 44,224 bookings were cancelled, representing a cancellation rate of 37.04%.
+
+Cancellation patterns can be investigated to identify factors affecting booking retention.
+
+5. Total estimated revenue amounts to 25,996,260.41 in the workbook's reporting units.
+
+City Hotels contribute approximately 55.37% of estimated revenue.
+
+Resort Hotels contribute approximately 44.63%.
+
+Comparing revenue contribution against booking volume can help identify differences in revenue generation across the two hotel categories.
+
+6. Average booking lead time is approximately 104 days.
+
+Average Daily Rate for reservations marked as Check-Out is approximately 99.99.
+
+Repeat-guest bookings account for approximately 3.19% of all booking records.
+
+Booking lead times, room pricing and repeat-guest behaviour can support forecasting demand, developing pricing strategies and customer retention initiatives.
+
+
+
+LEARNING OUTCOMES:
 
 Through this project, I gained practical experience in connecting multiple tools, automating repetitive data-handling tasks and translating processed datasets into meaningful business reports.
 The project also strengthened my understanding of how automation can improve the efficiency of the reporting process.
