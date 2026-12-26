@@ -1,16 +1,63 @@
-# Weekly-Business-Dashboardd
-This project was Advanced task 1 of my internship in NEXLEVR. It required us to make a dashboard that is automated to update every week.
+# Automated Weekly Business Dashboard
 
-Tools used: Google sheet, Make.com, Excel
+PROJECT OVERVIEW:
+This project focuses on developing an automated business data pipeline and an interactive Excel dashboard using hotel booking data.
+The workflow integrates Google Sheets, Make.com and Microsoft Excel to synchronise newly added records on a weekly basis, process the data and generate business insights through KPIs, pivot tables and visualisations.
 
-Step 1: Imported Hotel_data in Google sheet and created a table. Included a "sync_status" column and entered "synced" for every entry.
+Project Type: Data Analytics | Workflow Automation | Dashboard Creation
 
-Step 2: Imported data in excel file under "Raw Data" sheet and also added calculated columns to make dashboard creation easier.
+Project Context: Advanced Task 1 – NEXLEVER Internship
 
-Step 3: Used make.com to create a scenario which adds new data entered in google sheet (with blank entries under "Sync_status" since this new data is not synced) to the excel sheet "Raw Data" and updates the sync_status for these entries in google sheet.
+OBJECTIVE:
+The objective was to reduce manual data entry and create an automated process that keeps the Excel dashboard updated with new data records.
+The project demonstrates how workflow automation and spreadsheet-based analytics can be combined to support recurring business reporting.
 
-Step 4: Calculated 6 KPIs and 5 pivot tables under the "Analysis" sheet.
+TOOLS:
+(1) Google Sheets (Initial data storage and tracking synchronisation status)
+(2) Make.com (automated data transfer)
+(3) Microsoft Excel (KPI calculations, pivot tables and dashboard creation)
 
-Step 5: Created a dashboard using charts and tables and used formatting to make it look presentable.
 
-Step 6: Scheduled the running time to weeks and activated the scenario.
+PROJECT WORKINGS:
+
+Step 1 (Data Preparation)-
+Imported the hotel booking dataset into Google Sheets.
+Created a structured data table.
+Added a sync_status column to track whether records are transferred to excel
+
+Step 2 (Data Processing)-
+Imported the dataset into Excel under the Raw Data worksheet.
+Added calculated columns to support subsequent analysis.
+
+Step 3 (Automating data transfer)-
+Developed an automated scenario using Make.com such that it:
+(i) identifies newly added, unsynchronized records in Google Sheets.
+(ii) Transfers the new records into the Excel Raw Data worksheet.
+(iii) Updates the corresponding sync_status values in Google Sheets after records transferred to Excel.
+
+Step 4 (Data Analysis)-
+Calculated 6 Key Performance Indicators (KPIs).
+Created 5 pivot tables in the Analysis worksheet.
+Organized the processed information to facilitate reporting.
+
+Step 5 (Dashboard Creation)-
+Created an Excel dashboard using charts and tables.
+Applied formatting to improve readability and presentation.
+Presented key metrics and analytical summaries in a consolidated view.
+
+Step 6 (Scheduling)-
+Scheduled the Make.com scenario to run on a weekly schedule and activated the scenario.
+
+
+
+LEAERNING OUTCOMES:
+Through this project, I gained practical experience in connecting multiple tools, automating repetitive data-handling tasks and translating processed datasets into meaningful business reports.
+The project also strengthened my understanding of how automation can improve the efficiency of the reporting process.
+
+
+IMPROVEMENTS AREAS:
+Updating the scenario in a way that only identifies and transfers unique values to Excel so as to avoid any duplication.
+Better dashboard presentation.
+Any other recommendations are welcomed.
+
+Developed as part of an internship assignment at NEXLEVER.
