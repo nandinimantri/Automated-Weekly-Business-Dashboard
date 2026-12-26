@@ -4,7 +4,7 @@ PROJECT OVERVIEW:
 This project focuses on developing an automated business data pipeline and an interactive Excel dashboard using hotel booking data.
 The workflow integrates Google Sheets, Make.com and Microsoft Excel to synchronise newly added records on a weekly basis, process the data and generate business insights through KPIs, pivot tables and visualisations.
 
-
+![Hotel_Data_Dashboard](Hotel_Dashboard.png)
 
 Project Type: Data Analytics | Workflow Automation | Dashboard Creation
 
